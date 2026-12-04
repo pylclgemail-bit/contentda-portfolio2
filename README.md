@@ -9,7 +9,7 @@ A responsive, single-page editorial portfolio for contentda., a creative content
 - Introduction and founder note
 - Content services
 - Selected concept work: Morrow Coffee
-- Case study with social post concepts, short-form video storyboards and a sample weekly content calendar
+- Case study with social post concepts, short-form video storyboards, a sample weekly content calendar and an original editorial writing sample
 - Creative process and contact details
 
 ## Project files
@@ -17,6 +17,8 @@ A responsive, single-page editorial portfolio for contentda., a creative content
 - `index.html` — page content, metadata and contact links
 - `style.css` — responsive layout, typography and CSS illustrations
 - `script.js` — mobile navigation, current-year footer and reduced-motion-aware reveal effects
+
+The Morrow Coffee writing sample is original portfolio practice for a fictional brand. It is clearly labelled as a concept and should not be presented as commissioned or published client work.
 - `favicon.svg` — contentda. monogram favicon
 
 ## Hosting
