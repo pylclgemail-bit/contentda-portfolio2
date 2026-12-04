@@ -19,6 +19,18 @@
       });
     });
 
+    document.addEventListener('click', (event) => {
+      if (
+        nav.classList.contains('is-open') &&
+        !nav.contains(event.target) &&
+        !toggle.contains(event.target)
+      ) {
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open navigation');
+        nav.classList.remove('is-open');
+      }
+    });
+
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape' && nav.classList.contains('is-open')) {
         toggle.setAttribute('aria-expanded', 'false');
